@@ -2,7 +2,7 @@
  * LeetCode #1480: Running Sum of 1d Array
  * Difficulty: Easy
  * Language: Python3
- * Date: 2026-11-29T16:47:52.972Z
+ * Date: 2026-11-29
  */
 
 class Solution:
