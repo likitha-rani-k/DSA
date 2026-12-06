@@ -2,7 +2,7 @@
  * LeetCode #231: Power of Two
  * Difficulty: Easy
  * Language: Python3
- * Date: 2026-12-06T14:06:09.060Z
+ * Date: 2026-12-06T14:06:15.209Z
  */
 
 class Solution:
