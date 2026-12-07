@@ -2,7 +2,7 @@
  * LeetCode #704: Binary Search
  * Difficulty: Easy
  * Language: Python3
- * Date: 2026-12-07T13:32:59.257Z
+ * Date: 2026-12-07T13:33:13.420Z
  */
 
 class Solution:
