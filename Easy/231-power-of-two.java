@@ -2,7 +2,7 @@
  * LeetCode #231: Power of Two
  * Difficulty: Easy
  * Language: Java
- * Date: 2026-12-18T16:05:58.284Z
+ * Date: 2026-12-18T16:06:48.659Z
  */
 
 class Solution {
