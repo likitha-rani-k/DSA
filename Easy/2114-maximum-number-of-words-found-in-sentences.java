@@ -2,7 +2,7 @@
  * LeetCode #2114: Maximum Number of Words Found in Sentences
  * Difficulty: Easy
  * Language: Java
- * Date: 2026-12-18T15:02:18.208Z
+ * Date: 2026-12-18T15:02:54.046Z
  */
 
 class Solution {
