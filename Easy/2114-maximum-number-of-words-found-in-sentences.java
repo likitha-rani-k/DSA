@@ -2,7 +2,7 @@
  * LeetCode #2114: Maximum Number of Words Found in Sentences
  * Difficulty: Easy
  * Language: Java
- * Date: 2026-12-18T15:26:44.607Z
+ * Date: 2026-12-18T15:28:02.021Z
  */
 
 // Approach 1(counting words using split(" "))
@@ -31,8 +31,8 @@ class Solution {
             for(int j=0; j< sentences[i].length(); j++){
                 if(sentences[i].charAt(j) == ' '){
                     spaceCount += 1;
-                    wordCount = spaceCount+1;
                 }
+                wordCount = spaceCount+1;
             } 
             if(wordCount > maxWords){
                 maxWords = wordCount;
