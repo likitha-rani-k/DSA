@@ -2,7 +2,7 @@
  * LeetCode #1512: Number of Good Pairs
  * Difficulty: Easy
  * Language: Java
- * Date: 2026-12-19T09:03:46.464Z
+ * Date: 2026-12-19T09:03:59.459Z
  */
 
 class Solution {
