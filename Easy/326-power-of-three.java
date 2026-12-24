@@ -1,7 +1,7 @@
 /**
  * LeetCode #326: Power of Three
  * Difficulty: Easy
- * Language: Python3
+ * Language: Java
  * Date: 2026-12-06T14:10:49.055Z
  */
 
